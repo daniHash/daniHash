@@ -28,6 +28,7 @@
 <h2 align="center">Backend</h2>
 
 <p align="center">
+  <a href="https://nodejs.org/" target="_blank"><img src="https://go-skill-icons.vercel.app/api/icons?i=nodejs" width="50" alt="nodejs" /></a>
   <a href="https://supabase.com/" target="_blank"><img src="https://go-skill-icons.vercel.app/api/icons?i=supabase" width="50" alt="supabase" /></a>
   <a href="https://firebase.google.com/docs/database" target="_blank"><img src="https://go-skill-icons.vercel.app/api/icons?i=firebase" width="50" alt="firebase" /></a>
 </p>
