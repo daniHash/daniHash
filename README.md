@@ -41,7 +41,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/HTML5-1A1A1A?style=for-the-badge&logo=html5&logoColor=E34F26" />
-  <img src="https://img.shields.io/badge/CSS3-1A1A1A?style=for-the-badge&logo=css3&logoColor=1572B6" />
+  <img src="https://img.shields.io/badge/CSS3-1A1A1A?style=for-the-badge&logo=css&logoColor=1572B6" />
   <img src="https://img.shields.io/badge/JavaScript-1A1A1A?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />
   <img src="https://img.shields.io/badge/TypeScript-1A1A1A?style=for-the-badge&logo=typescript&logoColor=3178C6" />
   <img src="https://img.shields.io/badge/React-1A1A1A?style=for-the-badge&logo=react&logoColor=61DAFB" />
@@ -61,7 +61,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Node.js-1A1A1A?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E" />
-  <img src="https://img.shields.io/badge/MongoDB-1A1A1A?style=for-the-badge&logo=mongodb&logoColor=47A248" />
+  <!-- <img src="https://img.shields.io/badge/MongoDB-1A1A1A?style=for-the-badge&logo=mongodb&logoColor=47A248" /> -->
   <img src="https://img.shields.io/badge/Supabase-1A1A1A?style=for-the-badge&logo=supabase&logoColor=3FCF8E" />
   <img src="https://img.shields.io/badge/Firebase-1A1A1A?style=for-the-badge&logo=firebase&logoColor=FFCA28" />
 </p>
@@ -71,10 +71,10 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Figma-1A1A1A?style=for-the-badge&logo=figma&logoColor=F24E1E" />
   <img src="https://img.shields.io/badge/Git-1A1A1A?style=for-the-badge&logo=git&logoColor=F05032" />
-  <img src="https://img.shields.io/badge/GitHub-1A1A1A?style=for-the-badge&logo=github&logoColor=FFFFFF" />
+  <!-- <img src="https://img.shields.io/badge/GitHub-1A1A1A?style=for-the-badge&logo=github&logoColor=FFFFFF" /> -->
   <img src="https://img.shields.io/badge/NPM-1A1A1A?style=for-the-badge&logo=npm&logoColor=CB3837" />
-  <img src="https://img.shields.io/badge/VS_Code-1A1A1A?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC" />
-  <img src="https://img.shields.io/badge/Python-1A1A1A?style=for-the-badge&logo=python&logoColor=3776AB" />
+  <!-- <img src="https://img.shields.io/badge/VS_Code-1A1A1A?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC" /> -->
+  <img src="https://img.shields.io/badge/Python-1A1A1A?style=for-the-badge&logo=python" />
 </p>
 
 <br/>
