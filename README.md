@@ -111,6 +111,6 @@
   <i>Good design is not just how it looks. It's how it works.</i>
 </p>
 
-<p align="center">
+<!-- <p align="center">
   <sub>Designed & Built by DANI · © 2026</sub>
-</p>
+</p> -->
