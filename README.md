@@ -1,62 +1,116 @@
-<p align="center">  
-  <img src="./image/header.svg" />
-  🧑‍💻 Front-End Developer & UI/UX Designer 🎨
-    <!-- https://capsule-render.vercel.app/api?type=waving&color=006045&height=400&section=header&text=Hey%20dude,%20Im%20DANI&fontSize=85&fontColor=032e15&animation=fadeIn&fontAlignY=38&desc=Frontend%20Developer&descAlignY=65&descAlign=50&font=Bebas%20Neue -->
-</p>
-
-<!-- <p align="center">
-  <img src="./image/oct.png" alt="Danial Haj Hashem Khani" width="300"/>
-</p> -->
-
-<h2 align="center">Frontend</h2>
+<!-- ==================== HEADER ==================== -->
 
 <p align="center">
-  <!-- HTML - CSS - JAVASCRIPT - TAILWINDCSS - BOOTSTRAP - REACT - REDUX - ZUSTAND -->
-  <!-- Front-End Skills -->
-  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank"><img src="https://go-skill-icons.vercel.app/api/icons?i=html" width="50" alt="HTML" /></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank"><img src="https://go-skill-icons.vercel.app/api/icons?i=css" width="50" alt="CSS" /></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"><img src="https://go-skill-icons.vercel.app/api/icons?i=js" width="50" alt="JavaScript" /></a>
-  <a href="https://www.typescriptlang.org/" target="_blank"><img src="https://go-skill-icons.vercel.app/api/icons?i=ts" width="50" alt="TypeScript" /></a>
-  <a href="https://tailwindcss.com/" target="_blank"><img src="https://go-skill-icons.vercel.app/api/icons?i=tailwindcss" width="50" alt="TailwindCSS" /></a>
-  <a href="https://getbootstrap.com/" target="_blank"><img src="https://go-skill-icons.vercel.app/api/icons?i=bootstrap" width="50"  alt="Bootstrap" /></a>
-  <a href="https://react.dev/" target="_blank"><img src="https://go-skill-icons.vercel.app/api/icons?i=react" alt="React" width="50"/></a>
-  <a href="https://redux.js.org/" target="_blank"><img src="https://go-skill-icons.vercel.app/api/icons?i=redux"  alt="Redux" width="50"/></a>
-  <a href="https://zustand-demo.pmnd.rs/" target="_blank"><img src="https://go-skill-icons.vercel.app/api/icons?i=zustand"  alt="zustand" width="50"/></a>
-  <a href="https://tanstack.com/query/latest" target="_blank"><img src="https://go-skill-icons.vercel.app/api/icons?i=reactquery" width="50" alt="query" /></a>
+  <img src="./image/header.svg" width="100%" alt="DANI" />
 </p>
-
-<h2 align="center">Backend</h2>
-
-<p align="center">
-  <a href="https://nodejs.org/" target="_blank"><img src="https://go-skill-icons.vercel.app/api/icons?i=nodejs" width="50" alt="nodejs" /></a>
-  <a href="https://supabase.com/" target="_blank"><img src="https://go-skill-icons.vercel.app/api/icons?i=supabase" width="50" alt="supabase" /></a>
-  <a href="https://firebase.google.com/docs/database" target="_blank"><img src="https://go-skill-icons.vercel.app/api/icons?i=firebase" width="50" alt="firebase" /></a>
-</p>
-
-<h2 align="center">Other Tools</h2>
-<p align="center">
-  <!-- ILLUSTRATOR - FIGMA - GIT - NPM -->
-  <!-- Design & Tools -->
-  <a href="http://figma.com/@daniHash" target="_blank"><img src="https://go-skill-icons.vercel.app/api/icons?i=figma" width="50"  alt="Figma" /></a>
-  <a href="" target="_blank"><img src="https://go-skill-icons.vercel.app/api/icons?i=xd" width="50" alt="xd" /></a>
-  <a href="https://git-scm.com/" target="_blank"><img src="https://go-skill-icons.vercel.app/api/icons?i=git" width="50"  alt="Git" /></a>
-  <a href="https://www.npmjs.com/" target="_blank"><img src="https://go-skill-icons.vercel.app/api/icons?i=npm" width="50"  alt="Npm" /></a>
-  <a href="https://www.python.org/" target="_blank"><img src="https://go-skill-icons.vercel.app/api/icons?i=python" width="50"  alt="python" /></a>
-</p>
-
-<h3 align="center">Connect with Me</h3>
-
-<p align="center">
-  <a href="https://t.me/youllNeverKnowDani" target="_blank"><img src="https://github.com/CLorant/readme-social-icons/blob/main/large/filled/telegram.svg?short_path=b209bfa"/></a>
-  <a href="https://instagram.com/itsdanioo" target="_blank"><img src="https://github.com/CLorant/readme-social-icons/blob/main/large/filled/instagram.svg?short_path=b209bfa"/></a>
-  <a href="https://www.linkedin.com/in/danihash/" target="_blank"><img src="https://github.com/CLorant/readme-social-icons/blob/main/large/filled/linkedin.svg?short_path=b209bfa"/></a>
-</p>
-
 
 <h3 align="center">
-⚡ Clean code is my priority — I care about readability, maintainability, and quality in every project.
+  Front-End Developer <code>·</code> UI/UX Designer
 </h3>
 
 <p align="center">
-  <img src="image/your_cool_intro1.gif" alt="Cool GIF"/>
+  Crafting modern interfaces and meaningful digital experiences.
+</p>
+
+<p align="center">
+  <a href="https://github.com/daniHash"><img src="https://img.shields.io/badge/GitHub-daniHash-800020?style=flat-square&logo=github&logoColor=white" /></a>
+  <img src="https://img.shields.io/badge/Frontend-Development-800020?style=flat-square" />
+  <img src="https://img.shields.io/badge/UI%2FUX-Design-800020?style=flat-square" />
+</p>
+
+<br/>
+
+<!-- ==================== ABOUT ==================== -->
+
+<h2 align="center">01 / About Me</h2>
+
+<p align="center">
+  I'm Danial, a Front-End Developer and UI/UX Designer passionate about
+  building clean interfaces and meaningful digital products.
+  <br/>
+  I enjoy transforming ideas into functional, accessible, and visually refined experiences.
+</p>
+
+<br/>
+
+<!-- ==================== TECH STACK ==================== -->
+
+<h2 align="center">02 / Tech Stack</h2>
+
+<h3 align="center">Frontend Development</h3>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML5-1A1A1A?style=for-the-badge&logo=html5&logoColor=E34F26" />
+  <img src="https://img.shields.io/badge/CSS3-1A1A1A?style=for-the-badge&logo=css3&logoColor=1572B6" />
+  <img src="https://img.shields.io/badge/JavaScript-1A1A1A?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />
+  <img src="https://img.shields.io/badge/TypeScript-1A1A1A?style=for-the-badge&logo=typescript&logoColor=3178C6" />
+  <img src="https://img.shields.io/badge/React-1A1A1A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-1A1A1A?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4" />
+  <img src="https://img.shields.io/badge/Bootstrap-1A1A1A?style=for-the-badge&logo=bootstrap&logoColor=7952B3" />
+</p>
+
+<h3 align="center">State Management & Data Fetching</h3>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Redux_Toolkit-1A1A1A?style=for-the-badge&logo=redux&logoColor=764ABC" />
+  <img src="https://img.shields.io/badge/Zustand-1A1A1A?style=for-the-badge&logo=react&logoColor=FFFFFF" />
+  <img src="https://img.shields.io/badge/TanStack_Query-1A1A1A?style=for-the-badge&logo=reactquery&logoColor=FF4154" />
+</p>
+
+<h3 align="center">Backend & Database</h3>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Node.js-1A1A1A?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E" />
+  <img src="https://img.shields.io/badge/MongoDB-1A1A1A?style=for-the-badge&logo=mongodb&logoColor=47A248" />
+  <img src="https://img.shields.io/badge/Supabase-1A1A1A?style=for-the-badge&logo=supabase&logoColor=3FCF8E" />
+  <img src="https://img.shields.io/badge/Firebase-1A1A1A?style=for-the-badge&logo=firebase&logoColor=FFCA28" />
+</p>
+
+<h3 align="center">Design & Development Tools</h3>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Figma-1A1A1A?style=for-the-badge&logo=figma&logoColor=F24E1E" />
+  <img src="https://img.shields.io/badge/Git-1A1A1A?style=for-the-badge&logo=git&logoColor=F05032" />
+  <img src="https://img.shields.io/badge/GitHub-1A1A1A?style=for-the-badge&logo=github&logoColor=FFFFFF" />
+  <img src="https://img.shields.io/badge/NPM-1A1A1A?style=for-the-badge&logo=npm&logoColor=CB3837" />
+  <img src="https://img.shields.io/badge/VS_Code-1A1A1A?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC" />
+  <img src="https://img.shields.io/badge/Python-1A1A1A?style=for-the-badge&logo=python&logoColor=3776AB" />
+</p>
+
+<br/>
+
+<!-- ==================== CONTRIBUTION SNAKE ==================== -->
+
+<h2 align="center">03 / Contribution Activity</h2>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/daniHash/daniHash/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake Animation" />
+</p>
+
+<br/>
+
+<!-- ==================== CONNECT ==================== -->
+
+<h2 align="center">04 / Let's Connect</h2>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/danihash/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-800020?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://instagram.com/itsdanioo/" target="_blank"><img src="https://img.shields.io/badge/Instagram-800020?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+  <a href="https://t.me/danih8sh/"><img src="https://img.shields.io/badge/Telegram-800020?style=for-the-badge&logo=telegram&logoColor=white" /></a>
+</p>
+
+<br/>
+
+<!-- ==================== FOOTER ==================== -->
+
+<p align="center">
+  <img src="./image/your_cool_intro1.gif" width="100%" alt="DANI Animation" />
+</p>
+
+<p align="center">
+  <i>Good design is not just how it looks. It's how it works.</i>
+</p>
+
+<p align="center">
+  <sub>Designed & Built by DANI · © 2026</sub>
 </p>
